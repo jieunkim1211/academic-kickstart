@@ -66,11 +66,12 @@ subtitle = ""
  css_class = ""
 +++
 
-Linguistic Diversity and Inter-Group Violence (with Yu Zeng) <br/>
+Linguistic Diversity and Inter-Group Violence <br/>
+Incidental Language Exposure and Foreign Policy Attitudes (with Seo-young Silvia Kim) <br/>
+Plea Bargaining in China (with Yue Hou) <br/>
 The State-Led Speech Recognition Technology in China <br/>
 China's Blacklists (with Peter Lorentzen) <br/>
 A Formal Model of Autocratic Accommodation (with Tak-Huen Chau, Kevin O'Brien) <br/>
-Language and Political Attitudes under Authoritarianism: Experimental Evidence from China <br/>
 
 
 
