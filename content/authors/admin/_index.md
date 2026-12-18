@@ -73,4 +73,4 @@ Welcome! I am an Assistant Professor in the Department of Political Science and 
 
 I received my PhD in Political Science from UC Berkeley in 2021. Prior to joining Seoul National University, I was an Assistant Professor of Political Science at [NYU Shanghai](https://shanghai.nyu.edu) and a Postdoctoral Fellow at the Center for the Study of Contemporary China at the [University of Pennsylvania](https://cscc.sas.upenn.edu).
 
-Please find my CV [here](https://www.dropbox.com/scl/fi/j6npxngxvwe5yznwhwr29/Kim.Jieun_CV.pdf?rlkey=v5ro2zlrn4jju43w2omwmu0qe&st=gimv010q&dl=0). You can reach me at kim.jieun@snu.ac.kr.
+Please find my CV [here](https://www.dropbox.com/scl/fi/s9pgc7ocpoy22icf3dqbt/Kim.Jieun_CV.pdf?rlkey=56vhhef13zzhe792fmowh4uix&st=ce7lz7st&dl=0). You can reach me at kim.jieun@snu.ac.kr.
